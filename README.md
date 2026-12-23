@@ -60,7 +60,6 @@ v2.0.0 では、本番環境を EC2 / SQLite から **Cloudflare Python Workers 
 - Bootstrap、JavaScript（FlaskテンプレートのUI）
 - JSON（履歴dump、local・legacy設定・stateファイル）
 - pytest（自動テスト）、Wrangler / pywrangler（Worker packaging・運用）
-- Next.js / React / TypeScript / Vinext（別構成のmanual-site）
 
 Workerの依存関係は `pyproject.toml` / `uv.lock` / `pylock.toml` に固定しています。ローカルアプリは `requirements.txt` を使用します。
 
@@ -582,7 +581,6 @@ shuttlers-match-app/
 │   ├── score.py
 │   ├── stats.py
 │   └── ...
-├── manual-site/        # 操作マニュアル用の独立したWebサイト
 ├── config.example.json
 ├── config.json          # ローカル設定（Git管理対象外）
 ├── match_state.json     # 実行時状態（Git管理対象外）
