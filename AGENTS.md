@@ -16,7 +16,6 @@ Shuttlers Match App は、バドミントンイベントの参加者管理、ダ
 - `templates/`: Jinja テンプレート
 - `static/`: カード画像、CSV テンプレート等の静的ファイル
 - `tests/`: pytest による自動テスト
-- `manual-site/`: 参加者・管理者向けマニュアルサイト
 
 `models.py` では、参加者情報だけでなく、試合履歴、組み合わせセッション、
 LINE 通知関連情報も管理しています。
@@ -728,20 +727,6 @@ reset を変更する場合は少なくとも以下を確認してください�
 既存の reset 処理を単純化する際、対象データを広げたり狭めたりしないでください。
 
 
-## Manual Site Rules
-
-`manual-site/` はアプリ本体とは別に、参加者・管理者向けの利用方法を説明する
-コンテンツです。
-
-manual site を変更する場合は、実際のアプリ UI、route、操作手順と一致している
-ことを確認してください。
-
-アプリの仕様変更を行った場合、マニュアルへの影響があるか確認し、必要であれば
-更新候補として報告してください。
-
-マニュアルの更新だけを理由にアプリ本体の仕様を変更してはいけません。
-
-
 ## Security / Data Handling Rules
 
 - 実在する参加者情報を commit しないでください。
@@ -844,7 +829,7 @@ Review では style より先に以下を確認してください。
 - 実データ、DB、state file、dump file、secret、PayPay リンクが diff に
   含まれないこと
 - 新しい route と API が入力を検証し、不要な情報を返していないこと
-- `README.md`、`AGENTS.md`、manual site、setup 手順が実装と一致していること
+- `README.md`、`AGENTS.md`、setup 手順が実装と一致していること
 
 
 ## Completion Checklist
